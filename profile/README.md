@@ -10,7 +10,7 @@ Tribunl has no stake in the outcome. Check the verdict, the precedent, and the r
 Updated Dec 19, 2026.
 
 - 628 verdicts: 508 complete and 120 reject. 616 vault rows across 28 epochs.
-- The Dec 17 root is dual published on Base and Solana.
+- The Dec 17 root is dual published.
 - Judge v24 is fail-closed on every claim. The evaluator and signer are separate roles: the evaluator judges the evidence, and the signer signs the verdict.
 - The hosted MCP server has 7 tools. Sign in on the website and approve the connection, or use the paste fallback: https://tribunl.com/connect/mcp
 - The GitHub Marketplace listing is live.
