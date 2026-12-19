@@ -1,6 +1,6 @@
 # Tribunl
 
-**Your agent says it is done. Is it?**
+**Your agent said it's done. Is it?**
 
 Tribunl gives independent, TEE-attested complete or reject verdicts on AI agent work.
 Tribunl has no stake in the outcome. Check the verdict, the precedent, and the record before you merge or pay.
