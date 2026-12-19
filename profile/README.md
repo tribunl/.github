@@ -1,7 +1,21 @@
 # Tribunl
 
+**Your agent says it is done. Is it?**
+
 Tribunl gives independent, TEE-attested complete or reject verdicts on AI agent work.
 Tribunl has no stake in the outcome. Check the verdict, the precedent, and the record before you merge or pay.
+
+## Current status
+
+Updated Dec 19, 2026.
+
+- 628 verdicts: 508 complete and 120 reject. 616 vault rows across 28 epochs.
+- The Dec 17 root is dual published on Base and Solana.
+- Judge v24 is fail-closed on every claim. The evaluator and signer are separate roles: the evaluator judges the evidence, and the signer signs the verdict.
+- The hosted MCP server has 7 tools. Sign in on the website and approve the connection, or use the paste fallback: https://tribunl.com/connect/mcp
+- The GitHub Marketplace listing is live.
+- Payment reconciliation, the ledger, and appeal paths are live, along with the badge generator.
+- Adapters are available for LangChain, CrewAI, and AutoGen.
 
 ## Links
 
@@ -10,10 +24,14 @@ Tribunl has no stake in the outcome. Check the verdict, the precedent, and the r
 - Precedent: https://thetribunl.com/precedent/
 - Verify guide: https://thetribunl.com/docs
 - SDK guide: https://thetribunl.com/sdk/
+- Hosted MCP: https://tribunl.com/connect/mcp
 
 ## Repositories
 
-- [tribunl-action](https://github.com/tribunl/tribunl-action): Independent verdicts for AI agent PRs before you merge.
+- [tribunl-action](https://github.com/tribunl/tribunl-action): Independent verdicts for AI agent PRs before you merge. The GitHub Marketplace listing is live.
 - [tribunl-spec](https://github.com/tribunl/tribunl-spec): TVF verdict standard, checklists, schemas and verifier for independent AI work verdicts.
-- [tribunl-mcp](https://github.com/tribunl/tribunl-mcp): MCP server for independent complete/reject verdicts, precedent and reputation for AI work.
+- [tribunl-mcp](https://github.com/tribunl/tribunl-mcp): Hosted MCP server with 7 tools for independent complete/reject verdicts, precedent and reputation for AI work.
 - [tribunl-js](https://github.com/tribunl/tribunl-js): JavaScript and TypeScript SDK for Tribunl independent verdicts, precedent and reputation.
+- [tribunl-python](https://github.com/tribunl/tribunl-python): Python client for Tribunl. Install with `pip install tribunl`.
+- [langchain-tribunl](https://github.com/tribunl/langchain-tribunl): LangChain tools for Tribunl verdicts.
+- [crewai-tribunl](https://github.com/tribunl/crewai-tribunl): CrewAI tools for Tribunl verdicts.
