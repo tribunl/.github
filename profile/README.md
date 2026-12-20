@@ -20,6 +20,7 @@ Updated Dec 19, 2026.
 - Pay on Complete drop-in is live in @tribunl/sdk 0.2.0: client.payOnComplete wraps your release function. Complete releases exactly once, reject holds, 48 hour appeal finality by default, immediate release explicit opt-in. Tribunl never holds funds, no take rate. Guide: https://thetribunl.com/pay-on-complete/
 - Pay on Complete drop-in is also live in Python: tribunl 0.2.0 on PyPI, client.pay_on_complete wraps your release function, same semantics. Install: pip install tribunl. Spec: https://thetribunl.com/standard/pay-on-complete-0.1/
 - Vercel AI SDK gate is aligned to the same spec: @tribunl/ai-sdk 0.2.0, tribunlGate denies inside the 48 hour appeal window with pending-finality and a Release Signal receipt, finalizes exactly once after the deadline or waiver. Install: npm install @tribunl/ai-sdk ai zod. Docs: https://thetribunl.com/docs/#vercel-ai-sdk
+- GitHub Action releasable output is live in tribunl/tribunl-action v1.1.0 (@v1): releasable true only on a signed complete verdict that is final, pending-finality inside the 48 hour appeal window, rerun finalizes with no re-judging, Release Signal receipt on every judged outcome. Marketplace: https://github.com/marketplace/actions/tribunl-verdict
 - Weekly digest: [Interesting Fails Of The Week: The Tribunl Reject Digest, Issue 001](https://thetribunl.com/digest/001/) is live, with reject patterns from the week. [Archive](https://thetribunl.com/digest/), [RSS](https://thetribunl.com/digest/rss.xml), and [JSON feed](https://thetribunl.com/digest/feed.json).
 - [How it works](https://thetribunl.com/) and [Compare Tribunl](https://thetribunl.com/compare/).
 
@@ -35,7 +36,7 @@ Updated Dec 19, 2026.
 
 ## Repositories
 
-- [tribunl-action](https://github.com/tribunl/tribunl-action): Independent verdicts for AI agent PRs before you merge. The GitHub Marketplace listing is live.
+- [tribunl-action](https://github.com/tribunl/tribunl-action): Independent verdicts for AI agent PRs before you merge, plus the Pay on Complete releasable output in v1.1.0 (@v1). The GitHub Marketplace listing is live.
 - [tribunl-spec](https://github.com/tribunl/tribunl-spec): TVF verdict standard, checklists, schemas, verifier, and the Pay on Complete v0.1 spec with its conformance suite for independent AI work verdicts.
 - [tribunl-mcp](https://github.com/tribunl/tribunl-mcp): Hosted MCP server with 7 tools for independent complete/reject verdicts, precedent and reputation for AI work.
 - [tribunl-js](https://github.com/tribunl/tribunl-js): JavaScript and TypeScript SDK for Tribunl independent verdicts, precedent and reputation.
