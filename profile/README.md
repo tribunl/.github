@@ -17,6 +17,7 @@ Updated Dec 19, 2026.
 - The GitHub Marketplace listing is live.
 - Payment reconciliation, the ledger, and appeal paths are live, along with the badge generator.
 - Adapters are available for LangChain, CrewAI, AutoGen, and the Vercel AI SDK (@tribunl/ai-sdk on npm).
+- Pay on Complete drop-in is live in @tribunl/sdk 0.2.0: client.payOnComplete wraps your release function. Complete releases exactly once, reject holds, 48 hour appeal finality by default, immediate release explicit opt-in. Tribunl never holds funds, no take rate. Guide: https://thetribunl.com/pay-on-complete/
 - Weekly digest: [Interesting Fails Of The Week: The Tribunl Reject Digest, Issue 001](https://thetribunl.com/digest/001/) is live, with reject patterns from the week. [Archive](https://thetribunl.com/digest/), [RSS](https://thetribunl.com/digest/rss.xml), and [JSON feed](https://thetribunl.com/digest/feed.json).
 - [How it works](https://thetribunl.com/) and [Compare Tribunl](https://thetribunl.com/compare/).
 
