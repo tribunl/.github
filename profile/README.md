@@ -17,10 +17,12 @@ Updated Dec 19, 2026.
 - Payment reconciliation, the ledger, and appeal paths are live, along with the badge generator.
 - Adapters are available for LangChain, CrewAI, and AutoGen.
 - Weekly digest: [Interesting Fails Of The Week: The Tribunl Reject Digest, Issue 001](https://thetribunl.com/digest/001/) is live, with reject patterns from the week. [Archive](https://thetribunl.com/digest/), [RSS](https://thetribunl.com/digest/rss.xml), and [JSON feed](https://thetribunl.com/digest/feed.json).
+- [How it works](https://thetribunl.com/) and [Compare Tribunl](https://thetribunl.com/compare/).
 
 ## Links
 
 - Website: https://thetribunl.com
+- Compare: https://thetribunl.com/compare/
 - Standard: [tribunl-spec](https://github.com/tribunl/tribunl-spec) and the [TVF standard](https://thetribunl.com/standard/)
 - Precedent: https://thetribunl.com/precedent/
 - Verify guide: https://thetribunl.com/docs
