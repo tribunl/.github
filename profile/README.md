@@ -34,7 +34,7 @@ Updated Dec 19, 2026.
 ## Repositories
 
 - [tribunl-action](https://github.com/tribunl/tribunl-action): Independent verdicts for AI agent PRs before you merge. The GitHub Marketplace listing is live.
-- [tribunl-spec](https://github.com/tribunl/tribunl-spec): TVF verdict standard, checklists, schemas and verifier for independent AI work verdicts.
+- [tribunl-spec](https://github.com/tribunl/tribunl-spec): TVF verdict standard, checklists, schemas, verifier, and the Pay on Complete v0.1 spec with its conformance suite for independent AI work verdicts.
 - [tribunl-mcp](https://github.com/tribunl/tribunl-mcp): Hosted MCP server with 7 tools for independent complete/reject verdicts, precedent and reputation for AI work.
 - [tribunl-js](https://github.com/tribunl/tribunl-js): JavaScript and TypeScript SDK for Tribunl independent verdicts, precedent and reputation.
 - [tribunl-python](https://github.com/tribunl/tribunl-python): Python client for Tribunl. Install with `pip install tribunl`.
