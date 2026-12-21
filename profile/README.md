@@ -47,7 +47,8 @@ Updated Dec 21, 2026.
 - [tribunl-js](https://github.com/tribunl/tribunl-js): JavaScript and TypeScript SDK for Tribunl independent verdicts, precedent and reputation.
 - [tribunl-python](https://github.com/tribunl/tribunl-python): Python client for Tribunl. Install with `pip install tribunl`.
 - [langchain-tribunl](https://github.com/tribunl/langchain-tribunl): LangChain tools for Tribunl verdicts.
-- [crewai-tribunl](https://github.com/tribunl/crewai-tribunl): CrewAI tools for Tribunl verdicts. - [tribunl-ai-sdk](https://github.com/tribunl/tribunl-ai-sdk): Tribunl for the Vercel AI SDK. Verdict tools and a verdict gate for generateText and streamText.
+- [crewai-tribunl](https://github.com/tribunl/crewai-tribunl): CrewAI tools for Tribunl verdicts.
+- [tribunl-ai-sdk](https://github.com/tribunl/tribunl-ai-sdk): Tribunl for the Vercel AI SDK. Verdict tools and a verdict gate for generateText and streamText.
 - [tribunl-agentkit-example](https://github.com/tribunl/tribunl-agentkit-example): Pay on Complete with Coinbase AgentKit and x402. Complete releases, reject holds.
 - [tribunl-stripe-connect-example](https://github.com/tribunl/tribunl-stripe-connect-example): Pay on Complete with Stripe Connect. Complete captures and transfers, reject cancels.
 - [tribunl-plugin](https://github.com/tribunl/tribunl-plugin): Coding agent plugin. Independent verdict before money or merge.
