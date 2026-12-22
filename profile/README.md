@@ -46,7 +46,7 @@ Updated Dec 21, 2026.
 - [tribunl-mcp](https://github.com/tribunl/tribunl-mcp): Hosted MCP server with 7 tools for independent complete/reject verdicts, precedent and reputation for AI work.
 - [tribunl-js](https://github.com/tribunl/tribunl-js): JavaScript and TypeScript SDK for Tribunl independent verdicts, precedent and reputation.
 - [tribunl-python](https://github.com/tribunl/tribunl-python): Python client for Tribunl. Install with `pip install tribunl`.
-- [langchain-tribunl](https://github.com/tribunl/langchain-tribunl): LangChain tools for Tribunl verdicts.
+- [langchain-tribunl](https://github.com/tribunl/langchain-tribunl): LangChain tools for Tribunl verdicts. Listed in LangChain official Python integration providers docs as TribunlToolkit since Dec 22, 2026.
 - [crewai-tribunl](https://github.com/tribunl/crewai-tribunl): CrewAI tools for Tribunl verdicts.
 - [tribunl-ai-sdk](https://github.com/tribunl/tribunl-ai-sdk): Tribunl for the Vercel AI SDK. Verdict tools and a verdict gate for generateText and streamText.
 - [tribunl-agentkit-example](https://github.com/tribunl/tribunl-agentkit-example): Pay on Complete with Coinbase AgentKit and x402. Complete releases, reject holds.
