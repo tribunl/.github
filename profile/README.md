@@ -7,10 +7,10 @@ Tribunl has no stake in the outcome. Check the verdict, the precedent, and the r
 
 ## Current status
 
-Updated Dec 23, 2026.
+Updated Dec 24, 2026.
 
-- 694 verdicts: 513 complete and 181 reject. 682 vault rows across 31 epochs through Dec 21. Roots are published on Base mainnet through the Dec 21 epoch.
-- Dec 18, 2026 epoch root `0x79df0e9b171151cffc783bc2189482da92fa4a7ab28652b9e65520833828d1b7` dual-published Dec 20, 2026 on Base mainnet and Base Sepolia, the last dual-published epoch, roots mainnet only from the Dec 19 epoch onward. The Dec 19, 2026 epoch root `0x2fa8936aee27732d4ec9688d50e175848fd99937db687773be730d5982680158` was published Dec 21, 2026 on Base mainnet only, 3 complete and 19 reject. The Dec 20, 2026 epoch root `0xab6736b54fff79889b6c2286c09dfd12bb3937b74c8d6eced40e2d24cba84f79` was published Dec 22, 2026 on Base mainnet only, 1 complete and 21 reject. The Dec 21, 2026 epoch root `0x927c063afb374b2b76a386b86fc206c103050d29ff5871a0c9cbfa80b204325f` was published Dec 23, 2026 on Base mainnet only, 1 complete and 21 reject.
+- 738 verdicts: 513 complete and 225 reject. 726 vault rows across 33 epochs through Dec 23. Roots are published on Base mainnet through the Dec 22 epoch. The Dec 23 epoch root is built and not yet published.
+- Dec 18, 2026 epoch root `0x79df0e9b171151cffc783bc2189482da92fa4a7ab28652b9e65520833828d1b7` dual-published Dec 20, 2026 on Base mainnet and Base Sepolia, the last dual-published epoch, roots mainnet only from the Dec 19 epoch onward. The Dec 19, 2026 epoch root `0x2fa8936aee27732d4ec9688d50e175848fd99937db687773be730d5982680158` was published Dec 21, 2026 on Base mainnet only, 3 complete and 19 reject. The Dec 20, 2026 epoch root `0xab6736b54fff79889b6c2286c09dfd12bb3937b74c8d6eced40e2d24cba84f79` was published Dec 22, 2026 on Base mainnet only, 1 complete and 21 reject. The Dec 21, 2026 epoch root `0x927c063afb374b2b76a386b86fc206c103050d29ff5871a0c9cbfa80b204325f` was published Dec 23, 2026 on Base mainnet only, 1 complete and 21 reject. The Dec 22, 2026 epoch root `0x4c90d69d6a5c345c909a222e3480662e783952d0f366fa71beb56c189520b5b1` was published Dec 24, 2026 on Base mainnet only, 0 complete and 22 reject, tx `2cd3e6907bf45e27416be28d8df8ff7247230f04f0c6197f85700c88063f19fb`.
 
 - Judge v26 hardening is fail-closed on every claim, with claim inventory. The evaluator and signer are separate roles: the evaluator judges the evidence, and the signer signs the verdict.
 - The hosted MCP server has 7 tools at https://a2a.thetribunl.com/mcp. Sign in on the website and approve the connection, or use the paste-key fallback. Docs: https://thetribunl.com/mcp/
