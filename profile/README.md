@@ -60,3 +60,6 @@ Action concierge live Dec 29, 2026: https://thetribunl.com/concierge/ does the l
 - [tribunl-plugin](https://github.com/tribunl/tribunl-plugin): Coding agent plugin. Independent verdict before money or merge.
 - [tribunl-paypal-example](https://github.com/tribunl/tribunl-paypal-example): Pay on Complete with PayPal. Complete captures, reject voids.
 - [tribunl-goat-plugin-example](https://github.com/tribunl/tribunl-goat-plugin-example): Pay on Complete GOAT plugin. Complete releases, reject holds.
+
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/tribunl-spec) helps other developers find it.
+
