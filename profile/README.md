@@ -32,7 +32,7 @@ Action concierge live Dec 29, 2026: https://thetribunl.com/concierge/ does the l
 - GOAT plugin example repo is live at https://github.com/tribunl/tribunl-goat-plugin-example: PluginBase plugin with free precedent and reputation tools, paid evaluate that moves no money, and a pay gate registered only with a developer release callback and value cap, release exactly once only on final signed complete, reject holds, over-cap refused before judging, mock-tested 8/8 against real @goat-sdk/core 0.5.0, chain-agnostic, never touches the wallet, no live payment or GOAT listing or endorsement claimed.
 
 - GitHub Action releasable output is live in tribunl/tribunl-action v1.1.0 (@v1): releasable true only on a signed complete verdict that is final, pending-finality inside the 48 hour appeal window, rerun finalizes with no re-judging, Release Signal receipt on every judged outcome. Marketplace: https://github.com/marketplace/actions/tribunl-verdict
-- Weekly digest: [Interesting Fails Of The Week: The Tribunl Reject Digest, Issue 001](https://thetribunl.com/digest/001/) is live, with reject patterns from the week. [Archive](https://thetribunl.com/digest/), [RSS](https://thetribunl.com/digest/rss.xml), and [JSON feed](https://thetribunl.com/digest/feed.json).
+- Weekly digest: [Interesting Fails Of The Week: The Tribunl Reject Digest, Issue 003](https://thetribunl.com/digest/003/) is live, with reject patterns from the week. [Archive](https://thetribunl.com/digest/), [RSS](https://thetribunl.com/digest/rss.xml), and [JSON feed](https://thetribunl.com/digest/feed.json).
 - [How it works](https://thetribunl.com/) and [Compare Tribunl](https://thetribunl.com/compare/).
 
 ## Links
